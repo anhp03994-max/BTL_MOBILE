@@ -1,0 +1,61 @@
+package com.example.btl_mobile.ADAPTER;
+
+import android.content.Context;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.TextView;
+
+import com.example.btl_mobile.DTO.HOADON_DTO;
+import com.example.btl_mobile.R;
+
+import java.util.List;
+
+public class HOADON_ADAPTER {
+    private Context context;
+    private int layout;
+    private List<HOADON_DTO> HoadonDTO;
+    public HOADON_ADAPTER(Context context, int layout, List<HOADON_DTO> HoadonDTO) {
+        this.context = context;
+        this.layout = layout;
+        this.HoadonDTO = HoadonDTO;
+    }
+    @Override
+    public int getCount() {
+        return HoadonDTO.size();
+    }
+    @Override
+    public Object getItem(int position) {
+        return HoadonDTO.get(position);
+    }
+    @Override
+    public long getItemId(int position) {
+        return position;
+    }
+    @Override
+    public View getView(int position, View convertView, ViewGroup parent) {
+        LayoutInflater inflater = (LayoutInflater) context.getSystemService(Context.LAYOUT_INFLATER_SERVICE);
+        View row = inflater.inflate(layout, null);
+
+        TextView tvMAHD = row.findViewById(R.id.item_MAHD);
+        TextView tvNGAY = row.findViewById(R.id.item_NGAY);
+        TextView tvTEN = row.findViewById(R.id.item_TEN);
+        TextView tvMASP = row.findViewById(R.id.item_MASP);
+        TextView tvSL = row.findViewById(R.id.item_SL);
+        TextView tvGIA = row.findViewById(R.id.item_GIA);
+        TextView tvTHANHTIEN = row.findViewById(R.id.item_THANHTIEN);
+
+        HOADON_DTO hoadon = HoadonDTO.get(position);
+        tvMAHD.setText(hoadon.getMAHD());
+        tvNGAY.setText(hoadon.getNGAYLAP());
+        tvTEN.setText(hoadon.getTENDANGNHAP());
+        tvMASP.setText(hoadon.getMASP());
+        tvSL.setText(String.valueOf(hoadon.getSOLUONG()));
+        tvGIA.setText(hoadon.getGIA());
+        tvTHANHTIEN.setText(hoadon.getTHANHTIEN());
+
+        return row;
+    }
+
+
+}

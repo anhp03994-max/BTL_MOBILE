@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".GUI.MainDangky"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="16dp">
+
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/logo"
+        android:scaleType="centerInside" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="ĐĂNG KÝ TÀI KHOẢN"
+        android:textColor="@android:color/holo_orange_dark"
+        android:textSize="29dp"
+        android:visibility="visible"
+        android:layout_marginBottom="20dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <EditText
+            android:id="@+id/Ename"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@android:drawable/edit_text"
+            android:drawableLeft="@drawable/iconuser"
+            android:hint="Tên đăng nhập"
+            android:inputType="textPersonName"
+            android:padding="10dp" />
+        <EditText
+            android:id="@+id/Eemail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@android:drawable/edit_text"
+            android:drawableLeft="@drawable/iconemai"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:padding="10dp" />
+        <!-- TextBox Email -->
+
+        <!-- TextBox Mật khẩu -->
+        <EditText
+            android:id="@+id/Eten"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@android:drawable/edit_text"
+            android:drawableLeft="@drawable/iconuser"
+            android:hint="Họ tên"
+            android:inputType="textEmailAddress"
+            android:padding="10dp" />
+
+        <EditText
+            android:id="@+id/Epass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@android:drawable/edit_text"
+            android:drawableLeft="@drawable/iconpass"
+            android:hint="Mật khẩu"
+            android:inputType="textPassword"
+            android:padding="10dp" />
+
+        <EditText
+            android:id="@+id/Epass2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@android:drawable/edit_text"
+            android:drawableLeft="@drawable/iconpass"
+            android:hint="Nhập lại mật khẩu"
+            android:inputType="textPassword"
+            android:padding="10dp" />
+
+        <CheckBox
+            android:id="@+id/CheckP"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:onClick="showPass"
+            android:text="Hiển thị mật khẩu" />
+
+
+        <Button
+            android:id="@+id/btnDk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@android:color/holo_orange_dark"
+            android:padding="12dp"
+            android:text="Đăng Ký"
+            android:textColor="@android:color/white" />
+
+        <TextView
+            android:id="@+id/txtDn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            android:gravity="center"
+            android:text="Bạn đã có tài khoản? Đăng nhập"
+            android:textColor="#0825D9"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+</LinearLayout>

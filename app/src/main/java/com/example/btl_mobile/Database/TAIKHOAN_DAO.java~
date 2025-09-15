@@ -1,0 +1,65 @@
+package com.example.btl_mobile.Database;
+import static com.example.btl_mobile.GUI.Main.Database;
+import android.content.ContentValues;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+import com.example.btl_mobile.DTO.TAIKHOAN;
+
+public class TAIKHOAN_DAO {
+    public static Boolean Them_Tk(TAIKHOAN tk) {
+        SQLiteDatabase MyDB = Database.getReadableDatabase();
+        ContentValues contentValues = new ContentValues();
+        contentValues.put("EMAIL", tk.getEMAIL());
+        contentValues.put("TENDANGNHAP", tk.getTENDANGNHAP());
+        contentValues.put("MATKHAU", tk.getMATKHAU());
+        contentValues.put("CHUCVU", tk.getQUYEN());
+        long result = MyDB.insert("TaiKhoan", null, contentValues);
+        if (result == -1)
+            return false;
+        else
+            return true;
+    }
+    public static Boolean kiem_tra_EMAIL_(String EMAIL) {
+        SQLiteDatabase MyDB = Database.getWritableDatabase();
+        Cursor cursor = MyDB.rawQuery("Select * from TAIKHOAN where EMAIL = ?", new String[]{EMAIL});
+        if (cursor.getCount() > 0)
+            return true;
+        else
+            return false;
+    }
+    public static Boolean kiem_tra_TDN_(String TDN) {
+        SQLiteDatabase MyDB = Database.getWritableDatabase();
+        Cursor cursor = MyDB.rawQuery("Select * from TAIKHOAN where TENDANGNHAP = ?", new String[]{TDN});
+        if (cursor.getCount() > 0)
+            return true;
+        else
+            return false;
+    }
+
+    public static Boolean KiemTra_DN(String TENDANGNHAP, String MATKHAU, String CHUCVU) {
+        SQLiteDatabase MyDB = Database.getWritableDatabase();
+        Cursor cursor = MyDB.rawQuery("Select * from TAIKHOAN where TENDANGNHAP = ? and MATKHAU = ? and CHUCVU = ?", new String[]{TENDANGNHAP, MATKHAU,CHUCVU});
+        if (cursor.getCount() > 0)
+            return true;
+        else
+            return false;
+    }
+
+    public static TAIKHOAN get_thongtin(String email) {
+        TAIKHOAN studen = new TAIKHOAN();
+        SQLiteDatabase MyDB = Database.getWritableDatabase();
+        Cursor cursor = MyDB.rawQuery("Select * from TAIKHOAN where email = ?", new String[]{email});
+        if (cursor.getCount() > 0) {
+            cursor.moveToFirst();
+//            studen.setIdtk(cursor.getInt(0));
+//            studen.setEmail(cursor.getString(1));
+//            studen.setHoten(cursor.getString(2));
+//            studen.setMk(cursor.getString(3));
+//            studen.setSdt(cursor.getString(4));
+//            studen.setDiachi(cursor.getString(5));
+            cursor.close();
+            return studen;
+        }
+        return null;
+    }
+}

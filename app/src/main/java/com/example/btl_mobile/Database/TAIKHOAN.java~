@@ -1,0 +1,47 @@
+package com.example.btl_mobile.GUI;
+
+public class TAIKHOAN {
+    String EMAIL, TENDANGNHAP, MATKHAU, QUYEN;
+
+    public TAIKHOAN() {
+    }
+
+    public TAIKHOAN(String EMAIL, String TENDANGNHAP, String MATKHAU, String QUYEN) {
+        this.EMAIL = EMAIL;
+        this.TENDANGNHAP = TENDANGNHAP;
+        this.MATKHAU = MATKHAU;
+        this.QUYEN = QUYEN;
+    }
+
+    public String getEMAIL() {
+        return EMAIL;
+    }
+
+    public void setEMAIL(String EMAIL) {
+        this.EMAIL = EMAIL;
+    }
+
+    public String getTENDANGNHAP() {
+        return TENDANGNHAP;
+    }
+
+    public void setTENDANGNHAP(String TENDANGNHAP) {
+        this.TENDANGNHAP = TENDANGNHAP;
+    }
+
+    public String getMATKHAU() {
+        return MATKHAU;
+    }
+
+    public void setMATKHAU(String MATKHAU) {
+        this.MATKHAU = MATKHAU;
+    }
+
+    public String getQUYEN() {
+        return QUYEN;
+    }
+
+    public void setQUYEN(String QUYEN) {
+        this.QUYEN = QUYEN;
+    }
+}

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    app:cardCornerRadius="6dp"
+    android:layout_margin="5dp"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20sp"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tài khoản: "
+                android:textSize="15sp"
+                android:textColor="#7C7C7C"/>
+
+            <TextView
+                android:id="@+id/item_TaiKhoan"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="adminstrator"
+                android:textColor="#6C6C6C"
+                android:textSize="15sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="3sp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mật Khẩu: "
+                android:textSize="15sp"
+                android:textColor="#7C7C7C"/>
+            <TextView
+                android:id="@+id/item_MatKhau"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="adminstrator"
+                android:inputType="textPassword"
+                android:textSize="15sp"
+                android:textColor="#7C7C7C"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="3sp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Họ Tên: "
+                android:textSize="15sp"
+                android:textColor="#7C7C7C"/>
+            <TextView
+                android:id="@+id/item_HoTen"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="adminstrator"
+                android:textSize="15sp"
+                android:textColor="#7C7C7C"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="3sp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Email: "
+                android:textSize="15sp"
+                android:textColor="#7C7C7C"/>
+            <TextView
+                android:id="@+id/item_Email"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="adminstrator@gmail.com"
+                android:textSize="15sp"
+                android:textColor="#7C7C7C"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="3sp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quyền: "
+                android:textSize="15sp"
+                android:textColor="#7C7C7C"/>
+            <TextView
+                android:id="@+id/item_Quyen"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Admin"
+                android:textSize="15sp"
+                android:textColor="#7C7C7C"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>
